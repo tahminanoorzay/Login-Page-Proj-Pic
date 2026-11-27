@@ -15,3 +15,14 @@
   color: white;
   z-index: 2;
 }
+
+.formPadding {
+  padding: 0 90px 0 90px;
+}
+.footer-fonts {
+  font-size: 1rem;
+  line-height: 8px;
+}
+.footer-padding {
+  margin-top: 50px;
+}
