@@ -8,20 +8,17 @@
 .img-texts {
   position: absolute;
   top: 50%;
-  left: 40%;
-  transform: translate(-50%, -50%);
-  width: 75%;
-  text-align: left;
+  left: 0;
+  transform: translateY(-50%);
+  width: 100%;
   color: white;
   z-index: 2;
+  padding: 0 3rem;
 }
 
-.formPadding {
-  padding: 0 90px 0 90px;
-}
 .footer-fonts {
-  font-size: 1rem;
-  line-height: 8px;
+  font-size: 0.85rem;
+  line-height: 0.5;
 }
 .footer-padding {
   margin-top: 50px;
